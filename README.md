@@ -1,6 +1,6 @@
 # Cursor for macOS
 
-Cursor is a lightweight native code editor for macOS 15 and later. Each download supports both Apple silicon and Intel Macs.
+Cursor is a lightweight native code editor for Apple silicon Macs running macOS 15 or later.
 
 ## Download and install
 
